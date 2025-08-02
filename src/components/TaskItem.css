@@ -1,0 +1,58 @@
+body{
+  margin:0px;
+  padding: 0px;
+  background-color:#EAEBED;
+}
+
+
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background-color: white;
+  
+}
+
+.task-text {
+  flex: 1;
+  padding: 8px 12px;
+  margin-left: 8px;
+  color: #000;
+
+  
+}
+.task-item input[type="checkbox"] {
+  accent-color: #434851 ;
+    
+}
+.task-item input[type="checkbox"]:checked {
+  background-color: #4a4a4a; 
+  border-color: #4a4a4a;
+}
+.task-text.completed {
+  text-decoration: line-through;
+  color: #000000;
+  
+}
+
+.delete-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.task-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;       
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+

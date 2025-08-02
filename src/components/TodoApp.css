@@ -1,0 +1,12 @@
+.todo-container {
+  max-width: 400px;
+  margin: 230px auto;
+  font-family: 'Inter', sans-serif;
+ 
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

@@ -1,0 +1,18 @@
+.task-form {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color:#E5E5E7;
+}
+
+.task-error {
+  color: #F24822;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
